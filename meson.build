@@ -37,13 +37,4 @@ _gs_default_version = run_command('yq', '-r', '.version', 'Default.yml',
 
 
 ### subproject
-
-
-
-### custom
-subdir('custom')
-
-
-
-### package
-subdir('package' / _gs_option_package)
+subproject('virtio-win')
